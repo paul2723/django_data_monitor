@@ -27,7 +27,7 @@ SECRET_KEY = "django-insecure-e*i_tp)%2tp-n)r&&s@c+7^a*=had1mm%!_lcw)!v71rj5537y
 DEBUG = True
 
 ALLOWED_HOSTS = []
-
+API_URL = 'https://vic28code.pythonanywhere.com/landing/api/index/'
 
 # Application definition
 
