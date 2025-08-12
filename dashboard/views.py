@@ -1,3 +1,4 @@
+import requests
 from django.shortcuts import render
 import requests
 from django.conf import settings
@@ -11,6 +12,7 @@ def base(request):
 
     data = {
         'title': "Landing Page' Dashboard",
+        'total_responses': total_responses,
         'total_responses': total_responses,
     }
 
