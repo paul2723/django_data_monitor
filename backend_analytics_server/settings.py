@@ -25,8 +25,15 @@ SECRET_KEY = "django-insecure-e*i_tp)%2tp-n)r&&s@c+7^a*=had1mm%!_lcw)!v71rj5537y
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
+CSRF_TRUSTED_ORIGINS = [
+  "https://*.app.github.dev", # Solo si utiliza Codespaces
+  "https://localhost:8000",
+  "http://127.0.0.1:8000"
+]
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+  "*",
+]
 API_URL = 'https://vic28code.pythonanywhere.com/landing/api/index/'
 
 # Application definition
@@ -125,7 +132,11 @@ STATICFILES_DIRS = [
 
 API_URL = 'https://vic28code.pythonanywhere.com/landing/api/index/'
 
+# Fallo: acceso sin autenticación
+LOGIN_URL = '/login/'
 
+# Éxito: luego de autenticación exitosa
+LOGIN_REDIRECT_URL = '/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
