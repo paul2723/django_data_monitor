@@ -130,7 +130,6 @@ STATICFILES_DIRS = [
     os.path.join(BASE_DIR, STATIC_URL),
 ]
 
-API_URL = 'https://vic28code.pythonanywhere.com/landing/api/index/'
 
 # Fallo: acceso sin autenticación
 LOGIN_URL = '/login/'

@@ -1,4 +1,5 @@
 import requests
+from django.http import HttpResponse
 from django.shortcuts import render
 from django.conf import settings
 from django.contrib.auth.decorators import login_required
@@ -13,6 +14,7 @@ def base(request):
     data = {
         'title': "Landing Page' Dashboard",
         'total_responses': total_responses,
+        'respuestas': posts
     }
 
     return render(request, 'dashboard/index.html', data)
